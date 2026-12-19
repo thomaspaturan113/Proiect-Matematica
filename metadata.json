@@ -1,0 +1,6 @@
+{
+  "name": "EigenProstate — Analiză Spectrală RMN",
+  "description": "Aplicație academică interactivă și repository complet pentru clasificarea leziunilor prostatice (Benign BPH / Inflamație / Malign PCa) și separarea semnalelor RMN multiparametrice folosind Pseudoinversa Moore–Penrose, PCA/SVD (Eigenfaces), Robust PCA, NMF și HOSVD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
